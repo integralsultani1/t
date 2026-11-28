@@ -41,7 +41,7 @@ http://tv.cloudcdn.me:80/live.ts?channelId=414&deviceMac=00:1A:79:0B:3E:D7&uid=6
 
 
 #EXTINF:0.1tvg-id="geonews.pk" tvg-name="GEO NEWS HD" tvg-logo="https://i.postimg.cc/Jhsjkf5S/GEO-News-logo-in-Urdu.png" group-title="",GEO NEWS
-http://103.176.90.143:80/play/live.php?mac=00:1A:79:D0:32:B1&stream=281119&extension=ts&play_token=I2SCCuR5y7
+http://103.176.90.143:80/play/live.php?mac=00:1A:79:D0:32:B1&stream=118539&extension=ts&play_token=I2SCCuR5y7
 
 #EXTINF:0.1tvg-id="arynews.eg" tvg-name="ARY News HD" tvg-logo="https://i.postimg.cc/Xvr9CRgM/Arynews.jpg" group-title="",ARY News
 http://tv.cloudcdn.me:80/live.ts?channelId=386&deviceMac=00:1A:79:0B:3E:D7&uid=6769
@@ -616,7 +616,7 @@ http://103.176.90.143:80/play/live.php?mac=00:1A:79:D0:32:B1&stream=45608&extens
 
 
 #EXTINF:0.1tvg-id="nick.in" tvg-name="Nick" tvg-logo="https://i.postimg.cc/4x73bsj1/960px-Nickelodeon-2009-logo-svg.png" group-title="",Nick
-http://103.176.90.143:80/play/live.php?mac=00:1A:79:D0:32:B1&stream=1540023&extension=ts&play_token=I2SCCuR5y7
+http://103.176.90.143:80/play/live.php?mac=00:1A:79:D0:32:B1&stream=1540022&extension=ts&play_token=I2SCCuR5y7
 
 
 
