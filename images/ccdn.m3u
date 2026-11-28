@@ -191,8 +191,7 @@ http://204.52.191.254:80/play/live.php?mac=00:1A:79:1C:01:AA&stream=1181170&exte
 
 
 #EXTINF:0.1tvg-id="" tvg-name="Al Jazeera" tvg-logo="https://i.postimg.cc/28TWXkHg/TRT-World-logosu.png" group-title="", TRT World
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:1C:01:AA&stream=1695134&extension=ts&play_token=RAwe0AnryY
-
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:1C:01:AA&stream=162157&extension=ts&play_token=RAwe0AnryY
 
 #EXTINF:0.1tvg-id="" tvg-name="Skynews" tvg-logo="https://i.postimg.cc/L5Q15vZ2/skynews.jpg" group-title="", Sky News
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:1C:01:AA&stream=162155&extension=ts&play_token=MNiiTPrmgB
