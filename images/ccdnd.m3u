@@ -375,27 +375,27 @@ http://tv.cloudcdn.me:80/live.ts?channelId=57490&deviceMac=00:1A:79:0B:3E:D7&uid
 
 
 #EXTINF:0.1tvg-id="" tvg-name="Sony Sab" tvg-logo="https://i.postimg.cc/NjS5W5R4/SONY-SAB-SD.webp" group-title="",Sony Sab
-http://tv.cloudcdn.me:80/live.ts?channelId=14518&deviceMac=00:1A:79:0B:3E:D7&uid=6769
+http://tv.cloudcdn.me:80/live.ts?channelId=191&deviceMac=00:1A:79:0B:3E:D7&uid=6769
 
 #EXTINF:-1 tvg-id="183" tvg-name="Sony Max 2 " tvg-logo="https://i.postimg.cc/Y0STHqHt/1000-cb-20221026151354.webp" group-title="",Sony Max 2 
-http://103.176.90.143:80/play/live.php?mac=00:1A:79:D0:32:B1&stream=156118&extension=ts&play_token=I2SCCuR5y7
+http://tv.cloudcdn.me:80/live.ts?channelId=183&deviceMac=00:1A:79:0B:3E:D7&uid=6769
 
 
 #EXTINF:-1 tvg-id="184" tvg-name="Sony Max " tvg-logo="https://i.postimg.cc/Vv5ZhGqR/latest-cb-20221025030422.webp" group-title="",Sony Max 
-http://103.176.90.143:80/play/live.php?mac=00:1A:79:D0:32:B1&stream=156106&extension=ts&play_token=I2SCCuR5y7
+http://tv.cloudcdn.me:80/live.ts?channelId=184&deviceMac=00:1A:79:0B:3E:D7&uid=6769
 
 
 #EXTINF:-1 tvg-id="188" tvg-name="Sony Pal " tvg-logo="https://i.postimg.cc/BnkXdXx9/SONY-PAL-LOGO.webp" group-title="",Sony Pal 
-http://103.176.90.143:80/play/live.php?mac=00:1A:79:D0:32:B1&stream=156101&extension=ts&play_token=I2SCCuR5y7
+http://tv.cloudcdn.me:80/live.ts?channelId=188&deviceMac=00:1A:79:0B:3E:D7&uid=6769
 
 
 
 #EXTINF:-1 tvg-id="193" tvg-name="Sony TV " tvg-logo="https://i.postimg.cc/pL4pgpDv/SET-LOGO-HD.webp" group-title="",Sony TV 
-http://103.176.90.143:80/play/live.php?mac=00:1A:79:D0:32:B1&stream=156104&extension=ts&play_token=I2SCCuR5y7
+http://tv.cloudcdn.me:80/live.ts?channelId=193&deviceMac=00:1A:79:0B:3E:D7&uid=6769
 
 
 #EXTINF:-1 tvg-id="187" tvg-name="Sony Wah " tvg-logo="https://i.postimg.cc/HkRVfVQp/Sony-WAH.webp" group-title="",Sony Wah 
-http://103.176.90.143:80/play/live.php?mac=00:1A:79:D0:32:B1&stream=156039&extension=ts&play_token=I2SCCuR5y7
+http://tv.cloudcdn.me:80/live.ts?channelId=187&deviceMac=00:1A:79:0B:3E:D7&uid=6769
 
 
 
@@ -419,7 +419,7 @@ http://103.176.90.143:80/play/live.php?mac=00:1A:79:D0:32:B1&stream=155987&exten
 
 
 #EXTINF:-1 tvg-id="62412" tvg-name="Colors Cineplex BollywoodhD" tvg-logo="https://i.postimg.cc/zfhV58jh/Colors-Cineplex-Bollywood.webp" group-title="",Colors Cineplex Bollywood
-http://103.176.90.143:80/play/live.php?mac=00:1A:79:D0:32:B1&stream=946375&extension=ts&play_token=I2SCCuR5y7
+http://tv.cloudcdn.me:80/live.ts?channelId=62412&deviceMac=00:1A:79:0B:3E:D7&uid=6769
 
 #EXTINF:-1 tvg-id="470" tvg-name="Colors Cineplex " tvg-logo="https://i.postimg.cc/fRVSw4z2/tataplaybp.png" group-title="",TataPlay Bollywood Premiere
 http://103.176.90.143:80/play/live.php?mac=00:1A:79:D0:32:B1&stream=156028&extension=ts&play_token=I2SCCuR5y7
