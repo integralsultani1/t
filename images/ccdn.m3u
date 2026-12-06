@@ -377,27 +377,27 @@ http://tv.cloudcdn.me:80/live.ts?channelId=57490&deviceMac=00:1A:79:0B:3E:D7&uid
 
 
 #EXTINF:0.1tvg-id="" tvg-name="Sony Sab" tvg-logo="https://i.postimg.cc/NjS5W5R4/SONY-SAB-SD.webp" group-title="",Sony Sab
-http://tv.cloudcdn.me:80/live.ts?channelId=14518&deviceMac=00:1A:79:0B:3E:D7&uid=6769
+http://tv.cloudcdn.me:80/live.ts?channelId=191&deviceMac=00:1A:79:0B:3E:D7&uid=6769
+
+#EXTINF:-1 tvg-id="183" tvg-name="Sony Max 2 " tvg-logo="https://i.postimg.cc/Y0STHqHt/1000-cb-20221026151354.webp" group-title="",Sony Max 2 
+http://tv.cloudcdn.me:80/live.ts?channelId=183&deviceMac=00:1A:79:0B:3E:D7&uid=6769
 
 
-#EXTINF:-1 tvg-id="183" tvg-name="Sony Max 2" tvg-logo="https://i.postimg.cc/Y0STHqHt/1000-cb-20221026151354.webp" group-title="",Sony Max 2
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:72:9C:C4&stream=440276&extension=ts&play_token=z14ZoCgDaR
-
-#EXTINF:-1 tvg-id="184" tvg-name="Sony Max" tvg-logo="https://i.postimg.cc/Vv5ZhGqR/latest-cb-20221025030422.webp" group-title="",Sony Max
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:72:9C:C4&stream=440274&extension=ts&play_token=z14ZoCgDaR
+#EXTINF:-1 tvg-id="184" tvg-name="Sony Max " tvg-logo="https://i.postimg.cc/Vv5ZhGqR/latest-cb-20221025030422.webp" group-title="",Sony Max 
+http://tv.cloudcdn.me:80/live.ts?channelId=184&deviceMac=00:1A:79:0B:3E:D7&uid=6769
 
 
-#EXTINF:-1 tvg-id="188" tvg-name="Sony Pal" tvg-logo="https://i.postimg.cc/BnkXdXx9/SONY-PAL-LOGO.webp" group-title="",Sony Pal
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:72:9C:C4&stream=440283&extension=ts&play_token=z14ZoCgDaR
+#EXTINF:-1 tvg-id="188" tvg-name="Sony Pal " tvg-logo="https://i.postimg.cc/BnkXdXx9/SONY-PAL-LOGO.webp" group-title="",Sony Pal 
+http://tv.cloudcdn.me:80/live.ts?channelId=188&deviceMac=00:1A:79:0B:3E:D7&uid=6769
 
 
 
-#EXTINF:-1 tvg-id="193" tvg-name="Sony TV" tvg-logo="https://i.postimg.cc/pL4pgpDv/SET-LOGO-HD.webp" group-title="",Sony TV
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:72:9C:C4&stream=440272&extension=ts&play_token=z14ZoCgDaR
+#EXTINF:-1 tvg-id="193" tvg-name="Sony TV " tvg-logo="https://i.postimg.cc/pL4pgpDv/SET-LOGO-HD.webp" group-title="",Sony TV 
+http://tv.cloudcdn.me:80/live.ts?channelId=193&deviceMac=00:1A:79:0B:3E:D7&uid=6769
 
 
-#EXTINF:-1 tvg-id="187" tvg-name="Sony Wah" tvg-logo="https://i.postimg.cc/HkRVfVQp/Sony-WAH.webp" group-title="",Sony Wah
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:72:9C:C4&stream=440284&extension=ts&play_token=z14ZoCgDaR
+#EXTINF:-1 tvg-id="187" tvg-name="Sony Wah " tvg-logo="https://i.postimg.cc/HkRVfVQp/Sony-WAH.webp" group-title="",Sony Wah 
+http://tv.cloudcdn.me:80/live.ts?channelId=187&deviceMac=00:1A:79:0B:3E:D7&uid=6769
 
 
 
@@ -420,7 +420,7 @@ http://204.52.191.254:80/play/live.php?mac=00:1A:79:72:9C:C4&stream=440281&exten
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:72:9C:C4&stream=440286&extension=ts&play_token=z14ZoCgDaR
 
 #EXTINF:-1 tvg-id="62412" tvg-name="Colors Cineplex BollywoodhD" tvg-logo="https://i.postimg.cc/zfhV58jh/Colors-Cineplex-Bollywood.webp" group-title="",Colors Cineplex Bollywood
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:72:9C:C4&stream=440357&extension=ts&play_token=z14ZoCgDaR
+http://tv.cloudcdn.me:80/live.ts?channelId=62412&deviceMac=00:1A:79:0B:3E:D7&uid=6769
 
 #EXTINF:-1 tvg-id="470" tvg-name="Colors Cineplex" tvg-logo="https://i.postimg.cc/fRVSw4z2/tataplaybp.png" group-title="",TataPlay Bollywood Premiere
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:72:9C:C4&stream=440468&extension=ts&play_token=z14ZoCgDaR
