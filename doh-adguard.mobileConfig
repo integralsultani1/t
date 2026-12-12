@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>DNSSettings</key>
+			<dict>
+				<key>DNSProtocol</key>
+				<string>HTTPS</string>
+				<key>ServerAddresses</key>
+				<array>
+					<string>192.168.100.1</string>
+					
+				</array>
+				
+			</dict>
+			<key>PayloadDescription</key>
+			<string>AdGuard doh settings.</string>
+			<key>PayloadDisplayName</key>
+			<string>AdGuard-doh</string>
+			<key>PayloadIdentifier</key>
+			<string>com.apple.dnsSettings.managed.21E3C1F3-24B7-4DC1-8996-2E1ACDB779D4</string>
+			<key>PayloadType</key>
+			<string>com.apple.dnsSettings.managed</string>
+			<key>PayloadUUID</key>
+			<string>AE3AAFC0-A90C-43EE-93F7-37EE65CDC80E</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>ProhibitDisablement</key>
+			<false/>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>iOS DOH config AdGuard.</string>
+	<key>PayloadDisplayName</key>
+	<string>DNS Config AdGuard</string>
+	<key>PayloadIdentifier</key>
+	<string>org.goodarzi.dohag</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>2C2F7A4B-8337-4D64-9F0D-D15FA94622AF</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
